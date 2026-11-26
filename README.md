@@ -102,4 +102,4 @@ Every module runs from this folder as `python3 -m experiments.<name>`; each runn
 
 ## License and citation
 
-MIT License, see `LICENSE`. When you use this code, cite the paper: Axel Faes, "Gauge-Aware Conformal Prediction for Block-Term Tensor Factors".
+MIT License, see `LICENSE`. When you use this code, cite the paper: Axel Faes and Maryam Amir Haeri, "Gauge-Aware Conformal Prediction for Block-Term Tensor Factors".
