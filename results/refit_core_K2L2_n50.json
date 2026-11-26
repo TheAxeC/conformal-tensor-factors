@@ -1,0 +1,1725 @@
+{
+ "family": "core",
+ "K": 2,
+ "L": 2,
+ "n": 50,
+ "cohorts": 60,
+ "anchors": 400,
+ "scaling_refits": 20,
+ "calibration_cohorts": 29,
+ "cohort_draw": "own",
+ "alpha": 0.1,
+ "heldout_error": 0.6097634756917957,
+ "results": {
+  "repeat set: radius over norm": {
+   "mean": 1.1168,
+   "sd": 0.0409
+  },
+  "repeat set: share excluding zero": {
+   "mean": 0.2531,
+   "sd": 0.033
+  },
+  "index: repeat set covers refit": {
+   "mean": 0.4958,
+   "sd": 0.0436
+  },
+  "index: repeat set covers next visit": {
+   "mean": 0.43,
+   "sd": 0.0454
+  },
+  "sites index: coverage": {
+   "mean": 0.9241,
+   "sd": 0.014
+  },
+  "sites index: radius over norm": {
+   "mean": 2.185,
+   "sd": 0.1175
+  },
+  "sites index: block coverage min": {
+   "mean": 0.9216,
+   "sd": 0.0129
+  },
+  "sites index: block coverage mean": {
+   "mean": 0.9256,
+   "sd": 0.012
+  },
+  "sites index: block radius": {
+   "mean": 2.0731,
+   "sd": 0.2618
+  },
+  "sites index: share excluding zero": {
+   "mean": 0.0157,
+   "sd": 0.0056
+  },
+  "sites scaled index: coverage": {
+   "mean": 0.9315,
+   "sd": 0.0211
+  },
+  "sites scaled index: radius over norm": {
+   "mean": 1.5973,
+   "sd": 0.0812
+  },
+  "sites scaled index: block coverage min": {
+   "mean": 0.9218,
+   "sd": 0.0143
+  },
+  "sites scaled index: block coverage mean": {
+   "mean": 0.9296,
+   "sd": 0.0155
+  },
+  "sites scaled index: block radius": {
+   "mean": 1.5966,
+   "sd": 0.1815
+  },
+  "sites scaled index: share excluding zero": {
+   "mean": 0.0,
+   "sd": 0.0
+  },
+  "sites index: next-visit coverage": {
+   "mean": 0.9253,
+   "sd": 0.0065
+  },
+  "sites index: next-visit radius over norm": {
+   "mean": 2.3451,
+   "sd": 0.1398
+  },
+  "template: repeat set covers refit": {
+   "mean": 0.7434,
+   "sd": 0.0403
+  },
+  "template: repeat set covers next visit": {
+   "mean": 0.6463,
+   "sd": 0.042
+  },
+  "sites template: coverage": {
+   "mean": 0.9208,
+   "sd": 0.0125
+  },
+  "sites template: radius over norm": {
+   "mean": 1.7242,
+   "sd": 0.0803
+  },
+  "sites template: block coverage min": {
+   "mean": 0.919,
+   "sd": 0.0123
+  },
+  "sites template: block coverage mean": {
+   "mean": 0.9208,
+   "sd": 0.012
+  },
+  "sites template: block radius": {
+   "mean": 1.5846,
+   "sd": 0.1393
+  },
+  "sites template: share excluding zero": {
+   "mean": 0.0524,
+   "sd": 0.0118
+  },
+  "sites scaled template: coverage": {
+   "mean": 0.9248,
+   "sd": 0.0212
+  },
+  "sites scaled template: radius over norm": {
+   "mean": 1.4377,
+   "sd": 0.1228
+  },
+  "sites scaled template: block coverage min": {
+   "mean": 0.9217,
+   "sd": 0.0204
+  },
+  "sites scaled template: block coverage mean": {
+   "mean": 0.9245,
+   "sd": 0.0194
+  },
+  "sites scaled template: block radius": {
+   "mean": 1.3308,
+   "sd": 0.1237
+  },
+  "sites scaled template: share excluding zero": {
+   "mean": 0.0421,
+   "sd": 0.0136
+  },
+  "sites template: next-visit coverage": {
+   "mean": 0.9312,
+   "sd": 0.0055
+  },
+  "sites template: next-visit radius over norm": {
+   "mean": 2.0159,
+   "sd": 0.1127
+  },
+  "bootstrap template: coverage": {
+   "mean": 0.7896,
+   "sd": 0.0664
+  },
+  "bootstrap template: radius over norm": {
+   "mean": 1.0908,
+   "sd": 0.0963
+  },
+  "bootstrap template: block coverage min": {
+   "mean": 0.7786,
+   "sd": 0.0606
+  },
+  "bootstrap template: block coverage mean": {
+   "mean": 0.7881,
+   "sd": 0.0627
+  },
+  "bootstrap template: block radius": {
+   "mean": 1.008,
+   "sd": 0.1155
+  },
+  "bootstrap template: share excluding zero": {
+   "mean": 0.1543,
+   "sd": 0.0636
+  },
+  "bootstrap500 template: coverage": {
+   "mean": 0.8073,
+   "sd": 0.0632
+  },
+  "bootstrap500 template: radius over norm": {
+   "mean": 1.112,
+   "sd": 0.064
+  },
+  "bootstrap500 template: block coverage min": {
+   "mean": 0.7993,
+   "sd": 0.0626
+  },
+  "bootstrap500 template: block coverage mean": {
+   "mean": 0.8085,
+   "sd": 0.0609
+  },
+  "bootstrap500 template: block radius": {
+   "mean": 1.0264,
+   "sd": 0.126
+  },
+  "bootstrap500 template: share excluding zero": {
+   "mean": 0.1152,
+   "sd": 0.0609
+  },
+  "halves template: coverage": {
+   "mean": 0.9081,
+   "sd": 0.024
+  },
+  "halves template: radius over norm": {
+   "mean": 1.6509,
+   "sd": 0.1255
+  },
+  "halves template: block coverage min": {
+   "mean": 0.9043,
+   "sd": 0.0255
+  },
+  "halves template: block coverage mean": {
+   "mean": 0.9088,
+   "sd": 0.0234
+  },
+  "halves template: block radius": {
+   "mean": 1.5269,
+   "sd": 0.1998
+  },
+  "halves template: share excluding zero": {
+   "mean": 0.0628,
+   "sd": 0.0206
+  },
+  "halves_rate template: coverage": {
+   "mean": 0.9023,
+   "sd": 0.0351
+  },
+  "halves_rate template: radius over norm": {
+   "mean": 1.6382,
+   "sd": 0.1632
+  },
+  "halves_rate template: block coverage min": {
+   "mean": 0.8935,
+   "sd": 0.0389
+  },
+  "halves_rate template: block coverage mean": {
+   "mean": 0.9013,
+   "sd": 0.0359
+  },
+  "halves_rate template: block radius": {
+   "mean": 1.5123,
+   "sd": 0.2499
+  },
+  "halves_rate template: share excluding zero": {
+   "mean": 0.066,
+   "sd": 0.0266
+  },
+  "halves scaled template: coverage": {
+   "mean": 0.9205,
+   "sd": 0.0367
+  },
+  "halves scaled template: radius over norm": {
+   "mean": 1.431,
+   "sd": 0.1201
+  },
+  "halves scaled template: block coverage min": {
+   "mean": 0.9151,
+   "sd": 0.0358
+  },
+  "halves scaled template: block coverage mean": {
+   "mean": 0.9223,
+   "sd": 0.0347
+  },
+  "halves scaled template: block radius": {
+   "mean": 1.3347,
+   "sd": 0.1709
+  },
+  "halves scaled template: share excluding zero": {
+   "mean": 0.0423,
+   "sd": 0.0219
+  },
+  "halves_rate scaled template: coverage": {
+   "mean": 0.8805,
+   "sd": 0.0648
+  },
+  "halves_rate scaled template: radius over norm": {
+   "mean": 1.3148,
+   "sd": 0.1492
+  },
+  "halves_rate scaled template: block coverage min": {
+   "mean": 0.8675,
+   "sd": 0.0625
+  },
+  "halves_rate scaled template: block coverage mean": {
+   "mean": 0.8828,
+   "sd": 0.0607
+  },
+  "halves_rate scaled template: block radius": {
+   "mean": 1.2208,
+   "sd": 0.1946
+  },
+  "halves_rate scaled template: share excluding zero": {
+   "mean": 0.0708,
+   "sd": 0.0454
+  },
+  "anchor: repeat set covers refit": {
+   "mean": 0.8453,
+   "sd": 0.0458
+  },
+  "anchor: repeat set covers next visit": {
+   "mean": 0.7167,
+   "sd": 0.0486
+  },
+  "sites anchor: coverage": {
+   "mean": 0.9215,
+   "sd": 0.0121
+  },
+  "sites anchor: radius over norm": {
+   "mean": 1.3756,
+   "sd": 0.1085
+  },
+  "sites anchor: block coverage min": {
+   "mean": 0.9174,
+   "sd": 0.0094
+  },
+  "sites anchor: block coverage mean": {
+   "mean": 0.9217,
+   "sd": 0.0104
+  },
+  "sites anchor: block radius": {
+   "mean": 1.2845,
+   "sd": 0.1287
+  },
+  "sites anchor: share excluding zero": {
+   "mean": 0.1197,
+   "sd": 0.0322
+  },
+  "sites scaled anchor: coverage": {
+   "mean": 0.9207,
+   "sd": 0.0152
+  },
+  "sites scaled anchor: radius over norm": {
+   "mean": 1.1169,
+   "sd": 0.1186
+  },
+  "sites scaled anchor: block coverage min": {
+   "mean": 0.9096,
+   "sd": 0.0108
+  },
+  "sites scaled anchor: block coverage mean": {
+   "mean": 0.9229,
+   "sd": 0.0102
+  },
+  "sites scaled anchor: block radius": {
+   "mean": 1.0758,
+   "sd": 0.1209
+  },
+  "sites scaled anchor: share excluding zero": {
+   "mean": 0.1283,
+   "sd": 0.0598
+  },
+  "sites anchor: next-visit coverage": {
+   "mean": 0.9328,
+   "sd": 0.0054
+  },
+  "sites anchor: next-visit radius over norm": {
+   "mean": 1.836,
+   "sd": 0.125
+  },
+  "bootstrap anchor: coverage": {
+   "mean": 0.7526,
+   "sd": 0.0553
+  },
+  "bootstrap anchor: radius over norm": {
+   "mean": 0.8673,
+   "sd": 0.0723
+  },
+  "bootstrap anchor: block coverage min": {
+   "mean": 0.7268,
+   "sd": 0.0548
+  },
+  "bootstrap anchor: block coverage mean": {
+   "mean": 0.761,
+   "sd": 0.0449
+  },
+  "bootstrap anchor: block radius": {
+   "mean": 0.8005,
+   "sd": 0.0859
+  },
+  "bootstrap anchor: share excluding zero": {
+   "mean": 0.382,
+   "sd": 0.0999
+  },
+  "bootstrap500 anchor: coverage": {
+   "mean": 0.7936,
+   "sd": 0.0435
+  },
+  "bootstrap500 anchor: radius over norm": {
+   "mean": 0.8878,
+   "sd": 0.0681
+  },
+  "bootstrap500 anchor: block coverage min": {
+   "mean": 0.7729,
+   "sd": 0.0562
+  },
+  "bootstrap500 anchor: block coverage mean": {
+   "mean": 0.8,
+   "sd": 0.0417
+  },
+  "bootstrap500 anchor: block radius": {
+   "mean": 0.8344,
+   "sd": 0.1087
+  },
+  "bootstrap500 anchor: share excluding zero": {
+   "mean": 0.3391,
+   "sd": 0.1069
+  },
+  "halves anchor: coverage": {
+   "mean": 0.9346,
+   "sd": 0.0159
+  },
+  "halves anchor: radius over norm": {
+   "mean": 1.4553,
+   "sd": 0.1554
+  },
+  "halves anchor: block coverage min": {
+   "mean": 0.9251,
+   "sd": 0.0136
+  },
+  "halves anchor: block coverage mean": {
+   "mean": 0.9335,
+   "sd": 0.0144
+  },
+  "halves anchor: block radius": {
+   "mean": 1.3597,
+   "sd": 0.174
+  },
+  "halves anchor: share excluding zero": {
+   "mean": 0.1046,
+   "sd": 0.045
+  },
+  "halves_rate anchor: coverage": {
+   "mean": 0.9253,
+   "sd": 0.0247
+  },
+  "halves_rate anchor: radius over norm": {
+   "mean": 1.4167,
+   "sd": 0.1772
+  },
+  "halves_rate anchor: block coverage min": {
+   "mean": 0.906,
+   "sd": 0.0284
+  },
+  "halves_rate anchor: block coverage mean": {
+   "mean": 0.9213,
+   "sd": 0.0235
+  },
+  "halves_rate anchor: block radius": {
+   "mean": 1.3137,
+   "sd": 0.2005
+  },
+  "halves_rate anchor: share excluding zero": {
+   "mean": 0.1254,
+   "sd": 0.0644
+  },
+  "halves scaled anchor: coverage": {
+   "mean": 0.9486,
+   "sd": 0.0204
+  },
+  "halves scaled anchor: radius over norm": {
+   "mean": 1.2111,
+   "sd": 0.1276
+  },
+  "halves scaled anchor: block coverage min": {
+   "mean": 0.9303,
+   "sd": 0.023
+  },
+  "halves scaled anchor: block coverage mean": {
+   "mean": 0.9446,
+   "sd": 0.0189
+  },
+  "halves scaled anchor: block radius": {
+   "mean": 1.1597,
+   "sd": 0.1633
+  },
+  "halves scaled anchor: share excluding zero": {
+   "mean": 0.0948,
+   "sd": 0.0679
+  },
+  "halves_rate scaled anchor: coverage": {
+   "mean": 0.9084,
+   "sd": 0.0423
+  },
+  "halves_rate scaled anchor: radius over norm": {
+   "mean": 1.1013,
+   "sd": 0.1266
+  },
+  "halves_rate scaled anchor: block coverage min": {
+   "mean": 0.8761,
+   "sd": 0.0503
+  },
+  "halves_rate scaled anchor: block coverage mean": {
+   "mean": 0.9048,
+   "sd": 0.0388
+  },
+  "halves_rate scaled anchor: block radius": {
+   "mean": 1.0516,
+   "sd": 0.1763
+  },
+  "halves_rate scaled anchor: share excluding zero": {
+   "mean": 0.1626,
+   "sd": 0.1109
+  }
+ },
+ "per_cohort": {
+  "repeat set: radius over norm": [
+   1.1572,
+   1.1375,
+   1.0871,
+   1.032,
+   1.1269,
+   1.1041,
+   1.1185,
+   1.1714
+  ],
+  "repeat set: share excluding zero": [
+   0.2492,
+   0.2258,
+   0.265,
+   0.27,
+   0.2975,
+   0.245,
+   0.2858,
+   0.1867
+  ],
+  "index: repeat set covers refit": [
+   0.5317,
+   0.4502,
+   0.5299,
+   0.4449,
+   0.5375,
+   0.4261,
+   0.5273,
+   0.5184
+  ],
+  "index: repeat set covers next visit": [
+   0.4589,
+   0.3821,
+   0.4651,
+   0.3836,
+   0.4551,
+   0.3535,
+   0.4794,
+   0.4624
+  ],
+  "sites index: coverage": [
+   0.9341,
+   0.9157,
+   0.9384,
+   0.9049,
+   0.9471,
+   0.9243,
+   0.9068,
+   0.9217
+  ],
+  "sites index: radius over norm": [
+   2.249,
+   2.3223,
+   2.0732,
+   2.0533,
+   2.339,
+   2.2878,
+   2.0647,
+   2.091
+  ],
+  "sites index: block coverage min": [
+   0.9288,
+   0.9137,
+   0.9363,
+   0.9103,
+   0.9449,
+   0.9179,
+   0.9044,
+   0.9162
+  ],
+  "sites index: block coverage mean": [
+   0.9318,
+   0.921,
+   0.9416,
+   0.9119,
+   0.9456,
+   0.9218,
+   0.9116,
+   0.9198
+  ],
+  "sites index: block radius": [
+   2.2371,
+   2.1481,
+   2.0864,
+   1.9393,
+   2.5303,
+   1.9535,
+   2.1368,
+   1.5533
+  ],
+  "sites index: share excluding zero": [
+   0.0125,
+   0.0125,
+   0.0117,
+   0.0225,
+   0.0117,
+   0.0092,
+   0.0242,
+   0.0217
+  ],
+  "sites scaled index: coverage": [
+   0.9483,
+   0.9412,
+   0.9563,
+   0.8944,
+   0.9534,
+   0.9121,
+   0.9132,
+   0.9329
+  ],
+  "sites scaled index: radius over norm": [
+   1.6548,
+   1.719,
+   1.5138,
+   1.5002,
+   1.6466,
+   1.6594,
+   1.4879,
+   1.5964
+  ],
+  "sites scaled index: block coverage min": [
+   0.922,
+   0.9174,
+   0.9448,
+   0.9083,
+   0.9447,
+   0.9054,
+   0.9113,
+   0.9202
+  ],
+  "sites scaled index: block coverage mean": [
+   0.9396,
+   0.9312,
+   0.9537,
+   0.9096,
+   0.9485,
+   0.9144,
+   0.915,
+   0.9247
+  ],
+  "sites scaled index: block radius": [
+   1.77,
+   1.6349,
+   1.6325,
+   1.5265,
+   1.8877,
+   1.5003,
+   1.5871,
+   1.2338
+  ],
+  "sites scaled index: share excluding zero": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sites index: next-visit coverage": [
+   0.927,
+   0.9302,
+   0.9319,
+   0.9196,
+   0.9357,
+   0.9164,
+   0.9188,
+   0.9228
+  ],
+  "sites index: next-visit radius over norm": [
+   2.3481,
+   2.6269,
+   2.1373,
+   2.2981,
+   2.4031,
+   2.4208,
+   2.1959,
+   2.3304
+  ],
+  "template: repeat set covers refit": [
+   0.7874,
+   0.6576,
+   0.7187,
+   0.7212,
+   0.7471,
+   0.7638,
+   0.7789,
+   0.7727
+  ],
+  "template: repeat set covers next visit": [
+   0.691,
+   0.557,
+   0.6335,
+   0.6268,
+   0.6518,
+   0.6419,
+   0.7024,
+   0.6657
+  ],
+  "sites template: coverage": [
+   0.9414,
+   0.9018,
+   0.9085,
+   0.9199,
+   0.9111,
+   0.9301,
+   0.9216,
+   0.9322
+  ],
+  "sites template: radius over norm": [
+   1.7857,
+   1.8433,
+   1.6388,
+   1.6699,
+   1.6398,
+   1.6885,
+   1.6869,
+   1.8406
+  ],
+  "sites template: block coverage min": [
+   0.9418,
+   0.9026,
+   0.9074,
+   0.9191,
+   0.9085,
+   0.9281,
+   0.9157,
+   0.9286
+  ],
+  "sites template: block coverage mean": [
+   0.942,
+   0.9032,
+   0.9086,
+   0.9197,
+   0.9124,
+   0.929,
+   0.9206,
+   0.9308
+  ],
+  "sites template: block radius": [
+   1.7359,
+   1.6482,
+   1.588,
+   1.524,
+   1.7403,
+   1.404,
+   1.69,
+   1.3467
+  ],
+  "sites template: share excluding zero": [
+   0.04,
+   0.0458,
+   0.0633,
+   0.0575,
+   0.0617,
+   0.0608,
+   0.0608,
+   0.0292
+  ],
+  "sites scaled template: coverage": [
+   0.9534,
+   0.9091,
+   0.8844,
+   0.9231,
+   0.921,
+   0.9502,
+   0.9188,
+   0.9388
+  ],
+  "sites scaled template: radius over norm": [
+   1.4308,
+   1.5769,
+   1.2861,
+   1.3696,
+   1.4976,
+   1.4046,
+   1.2849,
+   1.6513
+  ],
+  "sites scaled template: block coverage min": [
+   0.9469,
+   0.9034,
+   0.8834,
+   0.9246,
+   0.9138,
+   0.9463,
+   0.9193,
+   0.9357
+  ],
+  "sites scaled template: block coverage mean": [
+   0.9512,
+   0.9066,
+   0.8898,
+   0.9253,
+   0.9169,
+   0.9471,
+   0.9211,
+   0.9377
+  ],
+  "sites scaled template: block radius": [
+   1.3957,
+   1.4384,
+   1.2739,
+   1.2376,
+   1.574,
+   1.1846,
+   1.3303,
+   1.2121
+  ],
+  "sites scaled template: share excluding zero": [
+   0.0642,
+   0.0325,
+   0.0642,
+   0.0333,
+   0.0417,
+   0.0292,
+   0.0425,
+   0.0292
+  ],
+  "sites template: next-visit coverage": [
+   0.9408,
+   0.9244,
+   0.925,
+   0.9327,
+   0.9273,
+   0.9306,
+   0.931,
+   0.9378
+  ],
+  "sites template: next-visit radius over norm": [
+   2.0033,
+   2.1976,
+   1.8596,
+   1.9907,
+   1.9576,
+   2.026,
+   1.9081,
+   2.184
+  ],
+  "bootstrap template: coverage": [
+   0.897,
+   0.7641,
+   0.6912,
+   0.8603,
+   0.7489,
+   0.8507,
+   0.7422,
+   0.7622
+  ],
+  "bootstrap template: radius over norm": [
+   1.2165,
+   1.2048,
+   0.9802,
+   1.1621,
+   1.0627,
+   1.1201,
+   0.9349,
+   1.045
+  ],
+  "bootstrap template: block coverage min": [
+   0.8674,
+   0.7537,
+   0.6809,
+   0.8531,
+   0.7353,
+   0.8291,
+   0.7449,
+   0.7641
+  ],
+  "bootstrap template: block coverage mean": [
+   0.8888,
+   0.7637,
+   0.6902,
+   0.8569,
+   0.745,
+   0.8404,
+   0.7491,
+   0.7706
+  ],
+  "bootstrap template: block radius": [
+   1.1782,
+   1.0769,
+   0.9535,
+   1.0596,
+   1.1167,
+   0.9246,
+   0.9624,
+   0.7923
+  ],
+  "bootstrap template: share excluding zero": [
+   0.1025,
+   0.1033,
+   0.2692,
+   0.0625,
+   0.1892,
+   0.1267,
+   0.2108,
+   0.17
+  ],
+  "bootstrap500 template: coverage": [
+   0.8918,
+   0.7127,
+   0.7114,
+   0.87,
+   0.8209,
+   0.8141,
+   0.8524,
+   0.7847
+  ],
+  "bootstrap500 template: radius over norm": [
+   1.2166,
+   1.1388,
+   1.0068,
+   1.1714,
+   1.1411,
+   1.0653,
+   1.0538,
+   1.102
+  ],
+  "bootstrap500 template: block coverage min": [
+   0.8752,
+   0.7204,
+   0.6901,
+   0.8676,
+   0.7999,
+   0.8074,
+   0.8495,
+   0.784
+  ],
+  "bootstrap500 template: block coverage mean": [
+   0.8874,
+   0.7237,
+   0.7102,
+   0.8717,
+   0.817,
+   0.8177,
+   0.8528,
+   0.7876
+  ],
+  "bootstrap500 template: block radius": [
+   1.1713,
+   1.0173,
+   0.9607,
+   1.0629,
+   1.2171,
+   0.8972,
+   1.0706,
+   0.8137
+  ],
+  "bootstrap500 template: share excluding zero": [
+   0.0867,
+   0.125,
+   0.2542,
+   0.0325,
+   0.0817,
+   0.1258,
+   0.0825,
+   0.1333
+  ],
+  "halves template: coverage": [
+   0.9389,
+   0.905,
+   0.8537,
+   0.9168,
+   0.9138,
+   0.9241,
+   0.9186,
+   0.8937
+  ],
+  "halves template: radius over norm": [
+   1.7579,
+   1.8637,
+   1.403,
+   1.6526,
+   1.6521,
+   1.6458,
+   1.6674,
+   1.5647
+  ],
+  "halves template: block coverage min": [
+   0.9351,
+   0.9035,
+   0.8441,
+   0.9148,
+   0.9066,
+   0.9204,
+   0.9164,
+   0.8933
+  ],
+  "halves template: block coverage mean": [
+   0.9387,
+   0.9084,
+   0.8555,
+   0.9179,
+   0.9131,
+   0.9236,
+   0.919,
+   0.8945
+  ],
+  "halves template: block radius": [
+   1.7106,
+   1.6775,
+   1.3582,
+   1.5141,
+   1.7471,
+   1.3779,
+   1.678,
+   1.1516
+  ],
+  "halves template: share excluding zero": [
+   0.045,
+   0.0417,
+   0.1125,
+   0.0625,
+   0.0592,
+   0.0658,
+   0.0642,
+   0.0517
+  ],
+  "halves_rate template: coverage": [
+   0.9489,
+   0.8864,
+   0.841,
+   0.9034,
+   0.911,
+   0.9313,
+   0.9348,
+   0.8613
+  ],
+  "halves_rate template: radius over norm": [
+   1.8469,
+   1.7568,
+   1.3605,
+   1.5868,
+   1.6392,
+   1.6953,
+   1.7981,
+   1.4217
+  ],
+  "halves_rate template: block coverage min": [
+   0.9382,
+   0.8763,
+   0.8252,
+   0.9048,
+   0.9,
+   0.9289,
+   0.9301,
+   0.8447
+  ],
+  "halves_rate template: block coverage mean": [
+   0.9463,
+   0.8903,
+   0.8376,
+   0.9085,
+   0.9096,
+   0.9293,
+   0.9338,
+   0.8553
+  ],
+  "halves_rate template: block radius": [
+   1.7842,
+   1.5844,
+   1.302,
+   1.4602,
+   1.729,
+   1.4053,
+   1.802,
+   1.0316
+  ],
+  "halves_rate template: share excluding zero": [
+   0.0392,
+   0.0483,
+   0.13,
+   0.0708,
+   0.0608,
+   0.0617,
+   0.045,
+   0.0725
+  ],
+  "halves scaled template: coverage": [
+   0.9719,
+   0.9033,
+   0.8415,
+   0.9347,
+   0.9314,
+   0.9509,
+   0.927,
+   0.9036
+  ],
+  "halves scaled template: radius over norm": [
+   1.5559,
+   1.5518,
+   1.1924,
+   1.4166,
+   1.5437,
+   1.4089,
+   1.314,
+   1.4647
+  ],
+  "halves scaled template: block coverage min": [
+   0.9618,
+   0.8857,
+   0.841,
+   0.9392,
+   0.9211,
+   0.9414,
+   0.9293,
+   0.9014
+  ],
+  "halves scaled template: block coverage mean": [
+   0.9676,
+   0.9017,
+   0.8475,
+   0.9413,
+   0.9308,
+   0.9507,
+   0.9313,
+   0.9073
+  ],
+  "halves scaled template: block radius": [
+   1.5033,
+   1.4166,
+   1.1759,
+   1.2973,
+   1.6358,
+   1.1866,
+   1.3686,
+   1.0937
+  ],
+  "halves scaled template: share excluding zero": [
+   0.0383,
+   0.0342,
+   0.0975,
+   0.0267,
+   0.0367,
+   0.0225,
+   0.0367,
+   0.0458
+  ],
+  "halves_rate scaled template: coverage": [
+   0.9741,
+   0.8384,
+   0.756,
+   0.8951,
+   0.9071,
+   0.9404,
+   0.9032,
+   0.8296
+  ],
+  "halves_rate scaled template: radius over norm": [
+   1.5796,
+   1.3477,
+   1.0466,
+   1.2852,
+   1.4455,
+   1.3581,
+   1.2314,
+   1.2241
+  ],
+  "halves_rate scaled template: block coverage min": [
+   0.9504,
+   0.8104,
+   0.7525,
+   0.8949,
+   0.885,
+   0.9224,
+   0.9056,
+   0.8184
+  ],
+  "halves_rate scaled template: block coverage mean": [
+   0.9649,
+   0.8391,
+   0.7656,
+   0.9064,
+   0.905,
+   0.9361,
+   0.9115,
+   0.8336
+  ],
+  "halves_rate scaled template: block radius": [
+   1.4843,
+   1.2248,
+   1.0365,
+   1.1834,
+   1.5149,
+   1.1316,
+   1.2852,
+   0.9054
+  ],
+  "halves_rate scaled template: share excluding zero": [
+   0.0467,
+   0.0583,
+   0.1775,
+   0.0433,
+   0.0575,
+   0.0292,
+   0.0483,
+   0.1058
+  ],
+  "anchor: repeat set covers refit": [
+   0.8846,
+   0.7604,
+   0.8757,
+   0.7781,
+   0.8508,
+   0.8509,
+   0.8803,
+   0.8818
+  ],
+  "anchor: repeat set covers next visit": [
+   0.7612,
+   0.6238,
+   0.7529,
+   0.6563,
+   0.7202,
+   0.7069,
+   0.7636,
+   0.7484
+  ],
+  "sites anchor: coverage": [
+   0.9319,
+   0.9128,
+   0.9151,
+   0.9129,
+   0.9008,
+   0.9347,
+   0.9367,
+   0.9273
+  ],
+  "sites anchor: radius over norm": [
+   1.3362,
+   1.6067,
+   1.2298,
+   1.4332,
+   1.2694,
+   1.4242,
+   1.3533,
+   1.3521
+  ],
+  "sites anchor: block coverage min": [
+   0.9221,
+   0.9128,
+   0.9082,
+   0.9146,
+   0.9017,
+   0.931,
+   0.9295,
+   0.9189
+  ],
+  "sites anchor: block coverage mean": [
+   0.9286,
+   0.9132,
+   0.9166,
+   0.9155,
+   0.9046,
+   0.9345,
+   0.9368,
+   0.9237
+  ],
+  "sites anchor: block radius": [
+   1.3129,
+   1.4465,
+   1.2266,
+   1.3219,
+   1.3698,
+   1.2085,
+   1.3842,
+   1.0057
+  ],
+  "sites anchor: share excluding zero": [
+   0.1217,
+   0.0758,
+   0.1692,
+   0.1,
+   0.1608,
+   0.1075,
+   0.1392,
+   0.0833
+  ],
+  "sites scaled anchor: coverage": [
+   0.9297,
+   0.9247,
+   0.9043,
+   0.9072,
+   0.9006,
+   0.9501,
+   0.9236,
+   0.9254
+  ],
+  "sites scaled anchor: radius over norm": [
+   1.0384,
+   1.3732,
+   0.9537,
+   1.182,
+   1.0627,
+   1.1625,
+   1.0477,
+   1.1151
+  ],
+  "sites scaled anchor: block coverage min": [
+   0.909,
+   0.9204,
+   0.8933,
+   0.9139,
+   0.9048,
+   0.9297,
+   0.9055,
+   0.9001
+  ],
+  "sites scaled anchor: block coverage mean": [
+   0.9228,
+   0.928,
+   0.9109,
+   0.9187,
+   0.9082,
+   0.941,
+   0.9324,
+   0.9214
+  ],
+  "sites scaled anchor: block radius": [
+   1.0498,
+   1.2575,
+   0.9848,
+   1.1421,
+   1.1939,
+   0.9838,
+   1.1316,
+   0.8634
+  ],
+  "sites scaled anchor: share excluding zero": [
+   0.1942,
+   0.05,
+   0.2208,
+   0.0692,
+   0.1708,
+   0.0983,
+   0.1492,
+   0.0742
+  ],
+  "sites anchor: next-visit coverage": [
+   0.9342,
+   0.9338,
+   0.931,
+   0.9251,
+   0.9263,
+   0.9395,
+   0.9416,
+   0.9312
+  ],
+  "sites anchor: next-visit radius over norm": [
+   1.7871,
+   2.112,
+   1.6678,
+   1.8162,
+   1.7411,
+   1.899,
+   1.7835,
+   1.8817
+  ],
+  "bootstrap anchor: coverage": [
+   0.8429,
+   0.671,
+   0.6896,
+   0.7711,
+   0.7157,
+   0.7442,
+   0.7748,
+   0.8112
+  ],
+  "bootstrap anchor: radius over norm": [
+   0.882,
+   0.981,
+   0.7315,
+   0.9275,
+   0.8525,
+   0.8447,
+   0.806,
+   0.9131
+  ],
+  "bootstrap anchor: block coverage min": [
+   0.7903,
+   0.6678,
+   0.6118,
+   0.7646,
+   0.7346,
+   0.7523,
+   0.7335,
+   0.7598
+  ],
+  "bootstrap anchor: block coverage mean": [
+   0.8365,
+   0.6984,
+   0.6996,
+   0.7815,
+   0.741,
+   0.7586,
+   0.7679,
+   0.8044
+  ],
+  "bootstrap anchor: block radius": [
+   0.8821,
+   0.8685,
+   0.7023,
+   0.8619,
+   0.9124,
+   0.7234,
+   0.7762,
+   0.6769
+  ],
+  "bootstrap anchor: share excluding zero": [
+   0.3633,
+   0.3108,
+   0.5858,
+   0.26,
+   0.4467,
+   0.4142,
+   0.4042,
+   0.2708
+  ],
+  "bootstrap500 anchor: coverage": [
+   0.8646,
+   0.7253,
+   0.7418,
+   0.8099,
+   0.8221,
+   0.7635,
+   0.8198,
+   0.8019
+  ],
+  "bootstrap500 anchor: radius over norm": [
+   0.9122,
+   0.9853,
+   0.7535,
+   0.9574,
+   0.9156,
+   0.847,
+   0.8472,
+   0.8846
+  ],
+  "bootstrap500 anchor: block coverage min": [
+   0.8325,
+   0.7293,
+   0.6579,
+   0.824,
+   0.8228,
+   0.7441,
+   0.7983,
+   0.7738
+  ],
+  "bootstrap500 anchor: block coverage mean": [
+   0.8641,
+   0.7424,
+   0.7376,
+   0.8243,
+   0.8236,
+   0.7745,
+   0.8277,
+   0.8059
+  ],
+  "bootstrap500 anchor: block radius": [
+   0.9185,
+   0.8905,
+   0.7271,
+   0.8953,
+   0.9865,
+   0.7281,
+   0.8761,
+   0.6529
+  ],
+  "bootstrap500 anchor: share excluding zero": [
+   0.3192,
+   0.24,
+   0.5492,
+   0.1642,
+   0.3467,
+   0.4008,
+   0.3817,
+   0.3108
+  ],
+  "halves anchor: coverage": [
+   0.9566,
+   0.9341,
+   0.901,
+   0.9272,
+   0.9434,
+   0.9303,
+   0.9337,
+   0.9507
+  ],
+  "halves anchor: radius over norm": [
+   1.4995,
+   1.7445,
+   1.1679,
+   1.5036,
+   1.4779,
+   1.3968,
+   1.3339,
+   1.518
+  ],
+  "halves anchor: block coverage min": [
+   0.9368,
+   0.9278,
+   0.8931,
+   0.9263,
+   0.9388,
+   0.9208,
+   0.9224,
+   0.9346
+  ],
+  "halves anchor: block coverage mean": [
+   0.9504,
+   0.9332,
+   0.9013,
+   0.9303,
+   0.945,
+   0.928,
+   0.9336,
+   0.9464
+  ],
+  "halves anchor: block radius": [
+   1.4742,
+   1.574,
+   1.1586,
+   1.4003,
+   1.595,
+   1.1764,
+   1.3679,
+   1.1316
+  ],
+  "halves anchor: share excluding zero": [
+   0.0933,
+   0.0575,
+   0.1983,
+   0.0792,
+   0.0942,
+   0.1175,
+   0.1433,
+   0.0533
+  ],
+  "halves_rate anchor: coverage": [
+   0.9648,
+   0.9197,
+   0.8809,
+   0.9296,
+   0.94,
+   0.9031,
+   0.9164,
+   0.9482
+  ],
+  "halves_rate anchor: radius over norm": [
+   1.5833,
+   1.6606,
+   1.1001,
+   1.5167,
+   1.4559,
+   1.2799,
+   1.2482,
+   1.4884
+  ],
+  "halves_rate anchor: block coverage min": [
+   0.9339,
+   0.9177,
+   0.8616,
+   0.9232,
+   0.9377,
+   0.8651,
+   0.8875,
+   0.9211
+  ],
+  "halves_rate anchor: block coverage mean": [
+   0.9538,
+   0.9217,
+   0.8798,
+   0.9305,
+   0.9411,
+   0.8936,
+   0.9116,
+   0.9387
+  ],
+  "halves_rate anchor: block radius": [
+   1.5365,
+   1.496,
+   1.0857,
+   1.4052,
+   1.5647,
+   1.0554,
+   1.2675,
+   1.0984
+  ],
+  "halves_rate anchor: share excluding zero": [
+   0.0883,
+   0.0717,
+   0.2492,
+   0.0783,
+   0.1017,
+   0.17,
+   0.1883,
+   0.0558
+  ],
+  "halves scaled anchor: coverage": [
+   0.9747,
+   0.9392,
+   0.9033,
+   0.9404,
+   0.9658,
+   0.9517,
+   0.9551,
+   0.9584
+  ],
+  "halves scaled anchor: radius over norm": [
+   1.2076,
+   1.4352,
+   0.9513,
+   1.2814,
+   1.2541,
+   1.1672,
+   1.1549,
+   1.2371
+  ],
+  "halves scaled anchor: block coverage min": [
+   0.9481,
+   0.9389,
+   0.8776,
+   0.9319,
+   0.9612,
+   0.9229,
+   0.9364,
+   0.9256
+  ],
+  "halves scaled anchor: block coverage mean": [
+   0.9634,
+   0.9461,
+   0.8987,
+   0.9439,
+   0.9625,
+   0.9418,
+   0.9495,
+   0.9511
+  ],
+  "halves scaled anchor: block radius": [
+   1.2245,
+   1.329,
+   0.955,
+   1.2277,
+   1.4107,
+   0.9909,
+   1.1843,
+   0.9554
+  ],
+  "halves scaled anchor: share excluding zero": [
+   0.1158,
+   0.0308,
+   0.2508,
+   0.0467,
+   0.0742,
+   0.0975,
+   0.1167,
+   0.0258
+  ],
+  "halves_rate scaled anchor: coverage": [
+   0.9727,
+   0.8809,
+   0.8293,
+   0.9064,
+   0.9526,
+   0.8798,
+   0.9204,
+   0.9254
+  ],
+  "halves_rate scaled anchor: radius over norm": [
+   1.1932,
+   1.2468,
+   0.8357,
+   1.1801,
+   1.1942,
+   1.0056,
+   1.0392,
+   1.1152
+  ],
+  "halves_rate scaled anchor: block coverage min": [
+   0.9238,
+   0.8869,
+   0.7944,
+   0.8909,
+   0.9431,
+   0.7969,
+   0.8885,
+   0.884
+  ],
+  "halves_rate scaled anchor: block coverage mean": [
+   0.9527,
+   0.8954,
+   0.827,
+   0.9132,
+   0.9473,
+   0.8674,
+   0.9152,
+   0.9202
+  ],
+  "halves_rate scaled anchor: block radius": [
+   1.1886,
+   1.1658,
+   0.828,
+   1.1324,
+   1.3316,
+   0.8383,
+   1.067,
+   0.8615
+  ],
+  "halves_rate scaled anchor: share excluding zero": [
+   0.1417,
+   0.0783,
+   0.4108,
+   0.0767,
+   0.1058,
+   0.2475,
+   0.1825,
+   0.0575
+  ]
+ }
+}

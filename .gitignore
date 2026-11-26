@@ -1,0 +1,22 @@
+# Generated, cached and dead-end files, which are not part of this deposit.
+attic/
+data/
+figures/
+hpc/logs/
+*.out
+__pycache__/
+*.py[cod]
+*.npy
+*.npz
+*.tgz
+.env
+*.netrc
+*.pem
+*.key
+.DS_Store
+*.pyc
+.cache/
+.pytest_cache/
+.ipynb_checkpoints/
+.env.*
+secrets/

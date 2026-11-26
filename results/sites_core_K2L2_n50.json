@@ -1,0 +1,663 @@
+{
+ "family": "core",
+ "K": 2,
+ "L": 2,
+ "n": 50,
+ "hospitals": {
+  "chapman_shaoxing": 10238,
+  "cpsc": 10265,
+  "georgia": 10337,
+  "ningbo": 34830,
+  "ptb": 516,
+  "ptbxl_site0": 7276,
+  "ptbxl_site1": 5995,
+  "ptbxl_site2": 4212,
+  "ptbxl_site3": 517,
+  "ptbxl_site4": 88,
+  "ptbxl_site5": 53
+ },
+ "calibration_hospitals": 9,
+ "reps": 5,
+ "results": {
+  "sites index alpha 0.2: coverage": {
+   "mean": 0.8928,
+   "sd": 0.0525
+  },
+  "sites index alpha 0.2: block coverage min": {
+   "mean": 0.8619,
+   "sd": 0.059
+  },
+  "sites index alpha 0.2: radius over norm": {
+   "mean": 2.0337,
+   "sd": 0.1335
+  },
+  "sites index alpha 0.2: share excluding zero": {
+   "mean": 0.0229,
+   "sd": 0.0068
+  },
+  "sites index alpha 0.2 chapman_shaoxing to cpsc: coverage": {
+   "mean": 0.8833,
+   "sd": 0.0363
+  },
+  "sites scaled index alpha 0.2: coverage": {
+   "mean": 0.9018,
+   "sd": 0.0859
+  },
+  "sites scaled index alpha 0.2: block coverage min": {
+   "mean": 0.8587,
+   "sd": 0.0937
+  },
+  "sites scaled index alpha 0.2: radius over norm": {
+   "mean": 1.5992,
+   "sd": 0.1251
+  },
+  "sites scaled index alpha 0.2: share excluding zero": {
+   "mean": 0.0001,
+   "sd": 0.0004
+  },
+  "sites scaled index alpha 0.2 chapman_shaoxing to cpsc: coverage": {
+   "mean": 0.891,
+   "sd": 0.0827
+  },
+  "sites index alpha 0.1: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites index alpha 0.1: block coverage min": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites index alpha 0.1: radius over norm": {
+   "mean": Infinity,
+   "sd": NaN
+  },
+  "sites index alpha 0.1: share excluding zero": {
+   "mean": 0.0,
+   "sd": 0.0
+  },
+  "sites index alpha 0.1 chapman_shaoxing to cpsc: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled index alpha 0.1: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled index alpha 0.1: block coverage min": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled index alpha 0.1: radius over norm": {
+   "mean": Infinity,
+   "sd": NaN
+  },
+  "sites scaled index alpha 0.1: share excluding zero": {
+   "mean": 0.0,
+   "sd": 0.0
+  },
+  "sites scaled index alpha 0.1 chapman_shaoxing to cpsc: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites index alpha 0.2 chapman_shaoxing to georgia: coverage": {
+   "mean": 0.8727,
+   "sd": 0.0156
+  },
+  "sites scaled index alpha 0.2 chapman_shaoxing to georgia: coverage": {
+   "mean": 0.8717,
+   "sd": 0.0497
+  },
+  "sites index alpha 0.1 chapman_shaoxing to georgia: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled index alpha 0.1 chapman_shaoxing to georgia: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites index alpha 0.2 chapman_shaoxing to ningbo: coverage": {
+   "mean": 0.884,
+   "sd": 0.0679
+  },
+  "sites scaled index alpha 0.2 chapman_shaoxing to ningbo: coverage": {
+   "mean": 0.8607,
+   "sd": 0.1218
+  },
+  "sites index alpha 0.1 chapman_shaoxing to ningbo: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled index alpha 0.1 chapman_shaoxing to ningbo: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites anchor alpha 0.2: coverage": {
+   "mean": 0.8889,
+   "sd": 0.0559
+  },
+  "sites anchor alpha 0.2: block coverage min": {
+   "mean": 0.8653,
+   "sd": 0.0638
+  },
+  "sites anchor alpha 0.2: radius over norm": {
+   "mean": 1.3211,
+   "sd": 0.1176
+  },
+  "sites anchor alpha 0.2: share excluding zero": {
+   "mean": 0.144,
+   "sd": 0.0359
+  },
+  "sites anchor alpha 0.2 chapman_shaoxing to cpsc: coverage": {
+   "mean": 0.8953,
+   "sd": 0.0487
+  },
+  "sites scaled anchor alpha 0.2: coverage": {
+   "mean": 0.8883,
+   "sd": 0.0801
+  },
+  "sites scaled anchor alpha 0.2: block coverage min": {
+   "mean": 0.8589,
+   "sd": 0.0866
+  },
+  "sites scaled anchor alpha 0.2: radius over norm": {
+   "mean": 1.1475,
+   "sd": 0.0999
+  },
+  "sites scaled anchor alpha 0.2: share excluding zero": {
+   "mean": 0.1342,
+   "sd": 0.0504
+  },
+  "sites scaled anchor alpha 0.2 chapman_shaoxing to cpsc: coverage": {
+   "mean": 0.9013,
+   "sd": 0.0503
+  },
+  "halves scaled anchor alpha 0.2: coverage": {
+   "mean": 0.8339,
+   "sd": 0.1016
+  },
+  "halves scaled anchor alpha 0.2: block coverage min": {
+   "mean": 0.7876,
+   "sd": 0.1173
+  },
+  "halves scaled anchor alpha 0.2: radius over norm": {
+   "mean": 1.0465,
+   "sd": 0.1201
+  },
+  "halves scaled anchor alpha 0.2: share excluding zero": {
+   "mean": 0.2188,
+   "sd": 0.0828
+  },
+  "halves scaled anchor alpha 0.2 chapman_shaoxing to cpsc: coverage": {
+   "mean": 0.8533,
+   "sd": 0.0619
+  },
+  "sites anchor alpha 0.1: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites anchor alpha 0.1: block coverage min": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites anchor alpha 0.1: radius over norm": {
+   "mean": Infinity,
+   "sd": NaN
+  },
+  "sites anchor alpha 0.1: share excluding zero": {
+   "mean": 0.0,
+   "sd": 0.0
+  },
+  "sites anchor alpha 0.1 chapman_shaoxing to cpsc: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled anchor alpha 0.1: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled anchor alpha 0.1: block coverage min": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled anchor alpha 0.1: radius over norm": {
+   "mean": Infinity,
+   "sd": NaN
+  },
+  "sites scaled anchor alpha 0.1: share excluding zero": {
+   "mean": 0.0,
+   "sd": 0.0
+  },
+  "sites scaled anchor alpha 0.1 chapman_shaoxing to cpsc: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "halves scaled anchor alpha 0.1: coverage": {
+   "mean": 0.9237,
+   "sd": 0.0592
+  },
+  "halves scaled anchor alpha 0.1: block coverage min": {
+   "mean": 0.8976,
+   "sd": 0.0767
+  },
+  "halves scaled anchor alpha 0.1: radius over norm": {
+   "mean": 1.2366,
+   "sd": 0.1406
+  },
+  "halves scaled anchor alpha 0.1: share excluding zero": {
+   "mean": 0.0922,
+   "sd": 0.0492
+  },
+  "halves scaled anchor alpha 0.1 chapman_shaoxing to cpsc: coverage": {
+   "mean": 0.9287,
+   "sd": 0.0344
+  },
+  "sites anchor alpha 0.2 chapman_shaoxing to georgia: coverage": {
+   "mean": 0.919,
+   "sd": 0.0288
+  },
+  "sites scaled anchor alpha 0.2 chapman_shaoxing to georgia: coverage": {
+   "mean": 0.915,
+   "sd": 0.057
+  },
+  "halves scaled anchor alpha 0.2 chapman_shaoxing to georgia: coverage": {
+   "mean": 0.8733,
+   "sd": 0.0725
+  },
+  "sites anchor alpha 0.1 chapman_shaoxing to georgia: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled anchor alpha 0.1 chapman_shaoxing to georgia: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "halves scaled anchor alpha 0.1 chapman_shaoxing to georgia: coverage": {
+   "mean": 0.934,
+   "sd": 0.0459
+  },
+  "sites anchor alpha 0.2 chapman_shaoxing to ningbo: coverage": {
+   "mean": 0.889,
+   "sd": 0.0374
+  },
+  "sites scaled anchor alpha 0.2 chapman_shaoxing to ningbo: coverage": {
+   "mean": 0.8817,
+   "sd": 0.0385
+  },
+  "halves scaled anchor alpha 0.2 chapman_shaoxing to ningbo: coverage": {
+   "mean": 0.8377,
+   "sd": 0.0451
+  },
+  "sites anchor alpha 0.1 chapman_shaoxing to ningbo: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled anchor alpha 0.1 chapman_shaoxing to ningbo: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "halves scaled anchor alpha 0.1 chapman_shaoxing to ningbo: coverage": {
+   "mean": 0.9163,
+   "sd": 0.0277
+  },
+  "sites index alpha 0.2 cpsc to chapman_shaoxing: coverage": {
+   "mean": 0.9177,
+   "sd": 0.0294
+  },
+  "sites scaled index alpha 0.2 cpsc to chapman_shaoxing: coverage": {
+   "mean": 0.964,
+   "sd": 0.0268
+  },
+  "sites index alpha 0.1 cpsc to chapman_shaoxing: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled index alpha 0.1 cpsc to chapman_shaoxing: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites index alpha 0.2 cpsc to georgia: coverage": {
+   "mean": 0.9053,
+   "sd": 0.028
+  },
+  "sites scaled index alpha 0.2 cpsc to georgia: coverage": {
+   "mean": 0.9097,
+   "sd": 0.0516
+  },
+  "sites index alpha 0.1 cpsc to georgia: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled index alpha 0.1 cpsc to georgia: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites index alpha 0.2 cpsc to ningbo: coverage": {
+   "mean": 0.876,
+   "sd": 0.0515
+  },
+  "sites scaled index alpha 0.2 cpsc to ningbo: coverage": {
+   "mean": 0.855,
+   "sd": 0.083
+  },
+  "sites index alpha 0.1 cpsc to ningbo: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled index alpha 0.1 cpsc to ningbo: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites anchor alpha 0.2 cpsc to chapman_shaoxing: coverage": {
+   "mean": 0.9293,
+   "sd": 0.0268
+  },
+  "sites scaled anchor alpha 0.2 cpsc to chapman_shaoxing: coverage": {
+   "mean": 0.954,
+   "sd": 0.0209
+  },
+  "halves scaled anchor alpha 0.2 cpsc to chapman_shaoxing: coverage": {
+   "mean": 0.8957,
+   "sd": 0.0581
+  },
+  "sites anchor alpha 0.1 cpsc to chapman_shaoxing: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled anchor alpha 0.1 cpsc to chapman_shaoxing: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "halves scaled anchor alpha 0.1 cpsc to chapman_shaoxing: coverage": {
+   "mean": 0.9663,
+   "sd": 0.0177
+  },
+  "sites anchor alpha 0.2 cpsc to georgia: coverage": {
+   "mean": 0.8803,
+   "sd": 0.0532
+  },
+  "sites scaled anchor alpha 0.2 cpsc to georgia: coverage": {
+   "mean": 0.8907,
+   "sd": 0.0821
+  },
+  "halves scaled anchor alpha 0.2 cpsc to georgia: coverage": {
+   "mean": 0.8337,
+   "sd": 0.1126
+  },
+  "sites anchor alpha 0.1 cpsc to georgia: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled anchor alpha 0.1 cpsc to georgia: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "halves scaled anchor alpha 0.1 cpsc to georgia: coverage": {
+   "mean": 0.9287,
+   "sd": 0.0463
+  },
+  "sites anchor alpha 0.2 cpsc to ningbo: coverage": {
+   "mean": 0.8473,
+   "sd": 0.0733
+  },
+  "sites scaled anchor alpha 0.2 cpsc to ningbo: coverage": {
+   "mean": 0.808,
+   "sd": 0.0895
+  },
+  "halves scaled anchor alpha 0.2 cpsc to ningbo: coverage": {
+   "mean": 0.73,
+   "sd": 0.0786
+  },
+  "sites anchor alpha 0.1 cpsc to ningbo: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled anchor alpha 0.1 cpsc to ningbo: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "halves scaled anchor alpha 0.1 cpsc to ningbo: coverage": {
+   "mean": 0.87,
+   "sd": 0.053
+  },
+  "sites index alpha 0.2 georgia to chapman_shaoxing: coverage": {
+   "mean": 0.8997,
+   "sd": 0.0291
+  },
+  "sites scaled index alpha 0.2 georgia to chapman_shaoxing: coverage": {
+   "mean": 0.9307,
+   "sd": 0.0623
+  },
+  "sites index alpha 0.1 georgia to chapman_shaoxing: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled index alpha 0.1 georgia to chapman_shaoxing: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites index alpha 0.2 georgia to cpsc: coverage": {
+   "mean": 0.8903,
+   "sd": 0.0519
+  },
+  "sites scaled index alpha 0.2 georgia to cpsc: coverage": {
+   "mean": 0.894,
+   "sd": 0.0988
+  },
+  "sites index alpha 0.1 georgia to cpsc: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled index alpha 0.1 georgia to cpsc: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites index alpha 0.2 georgia to ningbo: coverage": {
+   "mean": 0.9137,
+   "sd": 0.0349
+  },
+  "sites scaled index alpha 0.2 georgia to ningbo: coverage": {
+   "mean": 0.9207,
+   "sd": 0.0514
+  },
+  "sites index alpha 0.1 georgia to ningbo: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled index alpha 0.1 georgia to ningbo: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites anchor alpha 0.2 georgia to chapman_shaoxing: coverage": {
+   "mean": 0.9187,
+   "sd": 0.0254
+  },
+  "sites scaled anchor alpha 0.2 georgia to chapman_shaoxing: coverage": {
+   "mean": 0.9223,
+   "sd": 0.0667
+  },
+  "halves scaled anchor alpha 0.2 georgia to chapman_shaoxing: coverage": {
+   "mean": 0.871,
+   "sd": 0.0631
+  },
+  "sites anchor alpha 0.1 georgia to chapman_shaoxing: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled anchor alpha 0.1 georgia to chapman_shaoxing: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "halves scaled anchor alpha 0.1 georgia to chapman_shaoxing: coverage": {
+   "mean": 0.9533,
+   "sd": 0.0382
+  },
+  "sites anchor alpha 0.2 georgia to cpsc: coverage": {
+   "mean": 0.8683,
+   "sd": 0.0765
+  },
+  "sites scaled anchor alpha 0.2 georgia to cpsc: coverage": {
+   "mean": 0.8603,
+   "sd": 0.0904
+  },
+  "halves scaled anchor alpha 0.2 georgia to cpsc: coverage": {
+   "mean": 0.7693,
+   "sd": 0.1267
+  },
+  "sites anchor alpha 0.1 georgia to cpsc: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled anchor alpha 0.1 georgia to cpsc: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "halves scaled anchor alpha 0.1 georgia to cpsc: coverage": {
+   "mean": 0.9,
+   "sd": 0.0719
+  },
+  "sites anchor alpha 0.2 georgia to ningbo: coverage": {
+   "mean": 0.898,
+   "sd": 0.0618
+  },
+  "sites scaled anchor alpha 0.2 georgia to ningbo: coverage": {
+   "mean": 0.878,
+   "sd": 0.1035
+  },
+  "halves scaled anchor alpha 0.2 georgia to ningbo: coverage": {
+   "mean": 0.8193,
+   "sd": 0.1299
+  },
+  "sites anchor alpha 0.1 georgia to ningbo: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled anchor alpha 0.1 georgia to ningbo: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "halves scaled anchor alpha 0.1 georgia to ningbo: coverage": {
+   "mean": 0.9017,
+   "sd": 0.0961
+  },
+  "sites index alpha 0.2 ningbo to chapman_shaoxing: coverage": {
+   "mean": 0.8933,
+   "sd": 0.0621
+  },
+  "sites scaled index alpha 0.2 ningbo to chapman_shaoxing: coverage": {
+   "mean": 0.918,
+   "sd": 0.0851
+  },
+  "sites index alpha 0.1 ningbo to chapman_shaoxing: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled index alpha 0.1 ningbo to chapman_shaoxing: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites index alpha 0.2 ningbo to cpsc: coverage": {
+   "mean": 0.857,
+   "sd": 0.0967
+  },
+  "sites scaled index alpha 0.2 ningbo to cpsc: coverage": {
+   "mean": 0.8737,
+   "sd": 0.1305
+  },
+  "sites index alpha 0.1 ningbo to cpsc: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled index alpha 0.1 ningbo to cpsc: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites index alpha 0.2 ningbo to georgia: coverage": {
+   "mean": 0.921,
+   "sd": 0.0223
+  },
+  "sites scaled index alpha 0.2 ningbo to georgia: coverage": {
+   "mean": 0.9327,
+   "sd": 0.0395
+  },
+  "sites index alpha 0.1 ningbo to georgia: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled index alpha 0.1 ningbo to georgia: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites anchor alpha 0.2 ningbo to chapman_shaoxing: coverage": {
+   "mean": 0.892,
+   "sd": 0.0459
+  },
+  "sites scaled anchor alpha 0.2 ningbo to chapman_shaoxing: coverage": {
+   "mean": 0.9263,
+   "sd": 0.0665
+  },
+  "halves scaled anchor alpha 0.2 ningbo to chapman_shaoxing: coverage": {
+   "mean": 0.8897,
+   "sd": 0.088
+  },
+  "sites anchor alpha 0.1 ningbo to chapman_shaoxing: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled anchor alpha 0.1 ningbo to chapman_shaoxing: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "halves scaled anchor alpha 0.1 ningbo to chapman_shaoxing: coverage": {
+   "mean": 0.9583,
+   "sd": 0.0412
+  },
+  "sites anchor alpha 0.2 ningbo to cpsc: coverage": {
+   "mean": 0.8393,
+   "sd": 0.0283
+  },
+  "sites scaled anchor alpha 0.2 ningbo to cpsc: coverage": {
+   "mean": 0.818,
+   "sd": 0.0471
+  },
+  "halves scaled anchor alpha 0.2 ningbo to cpsc: coverage": {
+   "mean": 0.763,
+   "sd": 0.0777
+  },
+  "sites anchor alpha 0.1 ningbo to cpsc: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled anchor alpha 0.1 ningbo to cpsc: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "halves scaled anchor alpha 0.1 ningbo to cpsc: coverage": {
+   "mean": 0.8857,
+   "sd": 0.056
+  },
+  "sites anchor alpha 0.2 ningbo to georgia: coverage": {
+   "mean": 0.8903,
+   "sd": 0.0499
+  },
+  "sites scaled anchor alpha 0.2 ningbo to georgia: coverage": {
+   "mean": 0.9043,
+   "sd": 0.0642
+  },
+  "halves scaled anchor alpha 0.2 ningbo to georgia: coverage": {
+   "mean": 0.871,
+   "sd": 0.0895
+  },
+  "sites anchor alpha 0.1 ningbo to georgia: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "sites scaled anchor alpha 0.1 ningbo to georgia: coverage": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "halves scaled anchor alpha 0.1 ningbo to georgia: coverage": {
+   "mean": 0.9413,
+   "sd": 0.0476
+  }
+ }
+}
