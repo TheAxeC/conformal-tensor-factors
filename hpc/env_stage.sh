@@ -1,9 +1,10 @@
-# Sourced by every SLURM job (through hpc/stage.sh): extracts the packed env to /local/$USER/conformal-tensor-factors once per node
-# and points the system python3 at its site-packages (the venv's own bin/python is not relocatable). A
-# flock lets several jobs on one node share one extract.
+# Sourced by every SLURM job (through hpc/stage.sh): extracts the packed env to $SCRATCH_ROOT/$USER/conformal-tensor-factors
+# once per node and runs the Python the env carries (its python/ folder), or $ENV_PYTHON when set, with PYTHONPATH at
+# the env's site-packages. A flock lets several jobs on one node share one extract.
+export PYTHONNOUSERSITE=1   # the job imports only from its packed env, never from ~/.local
 ENV_NAME=ctf_env
 ENV_TARBALL="${ENV_TARBALL:-$HOME/envs/conformal-tensor-factors_env.tgz}"
-STAGE="/local/$USER/conformal-tensor-factors"
+STAGE="${SCRATCH_ROOT:-/local}/$USER/conformal-tensor-factors"
 if [ ! -f "$ENV_TARBALL" ]; then
   echo "ERROR: $ENV_TARBALL is missing. Build it on the cluster login node, from code/: bash -l hpc/env_build.sh" >&2
   exit 1
@@ -18,12 +19,13 @@ if [ ! -f "$STAGE/$ENV_NAME.ready" ] || [ "$ENV_TARBALL" -nt "$STAGE/$ENV_NAME.r
 fi
 touch "$STAGE/$ENV_NAME.ready"
 flock -u 9
-export PY=/usr/bin/python3
-# The site-packages folder is named after the python that built the env; the node's python must match.
+export PY="${ENV_PYTHON:-$STAGE/$ENV_NAME/python/bin/python3}"
+# The env's site-packages folder is named after the Python the env was built with; $PY must be that minor version, or
+# the compiled packages will not import. The Python the env carries always is; an ENV_PYTHON set by hand may not be.
 ENV_PY=$(ls "$STAGE/$ENV_NAME/lib" | grep -m1 '^python3\.')
 NODE_PY=$($PY -c 'import sys; print("python%d.%d" % sys.version_info[:2])')
 if [ "$ENV_PY" != "$NODE_PY" ]; then
-  echo "ERROR: env built for $ENV_PY, but $PY on $(hostname) is $NODE_PY; resubmit with --exclude=$(hostname)" >&2
+  echo "ERROR: the env was built for $ENV_PY, but $PY is $NODE_PY; leave ENV_PYTHON empty or set it to a $ENV_PY" >&2
   exit 1
 fi
 export PYTHONPATH="$STAGE/$ENV_NAME/lib/$ENV_PY/site-packages${PYTHONPATH:+:$PYTHONPATH}"

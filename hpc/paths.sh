@@ -1,5 +1,5 @@
-# The one editable place of the cluster pipeline: every data path, the partition, the resources of each job and the
-# settings each array job runs. hpc/run_all.sh and every job of hpc/ source this file; nothing else holds a path.
+# The one editable place of the cluster pipeline: every data path, the resources of each job and the settings each
+# array job runs. The partition, the QOS, the node-local disk and the Python are in hpc/cluster.sh. hpc/run_all.sh and every job of hpc/ source this file; nothing else holds a path.
 # Each path can also be set in the environment before running hpc/run_all.sh.
 
 # Raw inputs. Each data root defaults to a folder under $DATA_ROOT.
@@ -17,10 +17,6 @@ ENV_TARBALL="${ENV_TARBALL:-$HOME/envs/conformal-tensor-factors_env.tgz}"
 
 # Job logs.
 LOG_DIR="${LOG_DIR:-$CTF_CODE_DIR/hpc/logs}"
-
-# Partition and a node to leave out (empty for none).
-PARTITION="${PARTITION:-main-cpu}"
-EXCLUDE="${EXCLUDE:-ctit088}"
 
 # Resources per job: sbatch options for CPUs, memory and wall time. Each wall time of a result job is about twice the
 # longest elapsed time measured for a job of its kind, and never below 1 h; the cache jobs have no measured time.

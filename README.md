@@ -14,7 +14,7 @@ A block-term model writes each record (a 12-lead by 65-sample median beat) as a 
 
 ## Requirements
 
-Python 3.10 or later with numpy 1.24 or later (below 3), scipy 1.10 or later, pandas 2.0 or later, wfdb 4.1 or later and matplotlib 3.7 or later, as `requirements.txt` pins them: `pip install -r requirements.txt`. The result runs need a SLURM cluster with a CPU partition and node-local scratch at `/local`; `hpc/env_build.sh` builds the packed Python environment the jobs use. `paper.py` runs on a laptop in a few seconds.
+Python 3.10 or later with numpy 1.24 or later (below 3), scipy 1.10 or later, pandas 2.0 or later, wfdb 4.1 or later and matplotlib 3.7 or later, as `requirements.txt` pins them: `pip install -r requirements.txt`. The result runs need a SLURM cluster with a CPU partition and node-local scratch (`SCRATCH_ROOT`, default `/local`); `hpc/env_build.sh` builds the packed Python environment the jobs use, which carries its own CPython 3.12.3 (`hpc/python.sh`) and the exact packages of the reported runs (`hpc/requirements-lock.txt`: numpy 2.5.5, scipy 1.18.1, pandas 3.1.1, wfdb 4.3.1, matplotlib 3.11.2). `paper.py` runs on a laptop in a few seconds.
 
 ## Data
 
@@ -28,7 +28,7 @@ Three raw inputs, none shipped here. Every path is set in `hpc/paths.sh`, each f
 
 ## Run
 
-On the cluster login node, once: `bash -l hpc/env_build.sh` (installs the packages into a venv on the login node's `/tmp` and packs it to `$ENV_TARBALL`; it computes nothing). Then the one documented command:
+On the cluster login node, once: `bash -l hpc/env_build.sh` (puts CPython 3.12.3 into a venv on the login node's `/tmp`, installs `hpc/requirements-lock.txt` into it and packs it to `$ENV_TARBALL`; it computes nothing). Then the one documented command:
 
     bash run_all.sh             # check every prerequisite, then submit the whole SLURM dependency graph
     bash run_all.sh --dry-run   # check the prerequisites and print every sbatch line with its dependency; submits nothing
@@ -40,6 +40,20 @@ The result files ship in `results/`, so `python3 paper.py` rebuilds every figure
     python3 paper.py
 
 It writes `figures/*.pdf` and `figures/*.png`, writes each table's tabular to `results/tables/<name>.tex`, and prints every result number of the text, section by section.
+
+## Running on another cluster
+
+`run_all.sh` reads its cluster settings from environment variables, each with the University of Twente value as its default (`hpc/cluster.sh`), and stops before it submits anything when one of them does not exist on the cluster it runs on:
+
+| Variable | Default | What it sets |
+| --- | --- | --- |
+| `CPU_PARTITION` | `main-cpu` | partition of the jobs that use no GPU; empty: the `--partition` line of each job script |
+| `SLURM_QOS` | empty | quality of service of every job; empty: the cluster default |
+| `SCRATCH_ROOT` | `/local` | node-local disk the jobs stage the environment and work on |
+| `ENV_PYTHON` | `/usr/bin/python3` | the Python that builds the packed environment and runs it on the nodes |
+
+For example: `CPU_PARTITION=cpu SCRATCH_ROOT=/scratch bash run_all.sh`. `ENV_PYTHON` must be the same minor version on the login node, where the environment is built, and on the compute nodes; a job stops on a node where it is not. The pipeline has no GPU job, so the GPU variables are unused.
+
 
 ## What each result comes from
 
@@ -74,7 +88,7 @@ The settings are `<family> <K> <L> <n>`: ll1 with K = 4, L = 1 at n = 50, 150 an
 
     run_all.sh              the one documented command (calls hpc/run_all.sh)
     paper.py                every figure, table and result number of the paper from results/
-    requirements.txt        the packages the code imports
+    requirements.txt        the packages the code imports, for a local install
     core/btd.py             rank-(L,L,1) block-term decomposition (ll1), ridge-regularised alternating least squares
     core/coreblocks.py      block model with an L x L core per record and block (core), and the Procrustes rotation of two fits
     core/gauge.py           block matching: index, template (weight cosine, subspace angles)
@@ -89,10 +103,13 @@ The settings are `<family> <K> <L> <n>`: ll1 with K = 4, L = 1 at n = 50, 150 an
     experiments/ptbxl_refit.py       replication sets on PTB-XL sub-cohorts (main runs, grid, per-record run)
     experiments/mimic_refit.py       replication sets on MIMIC-IV-ECG sinus-rhythm sub-cohorts
     experiments/physionet_sites.py   replication sets across PhysioNet 2021 hospitals
-    hpc/paths.sh            every path, the partition, the resources of each job and the settings of each array job
+    hpc/paths.sh            every path, the resources of each job and the settings of each array job
+    hpc/cluster.sh          the partition, the QOS, the node-local disk and the Python ("Running on another cluster")
     hpc/run_all.sh          prerequisite checks and the SLURM dependency graph
     hpc/stage.sh            sourced by every job: env, scratch folder, input staging, result copy
     hpc/env_build.sh        builds the packed Python environment on the login node
+    hpc/python.sh           the CPython build the environment carries, by version, URL and SHA-256
+    hpc/requirements-lock.txt  the exact packages of the environment of the reported runs
     hpc/env_stage.sh        extracts it on each compute node
     hpc/*.slurm             one job per cache, per run family and for paper.py
     results/                the result files of the runs, and results/tables/

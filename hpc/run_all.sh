@@ -6,7 +6,8 @@
 # Run it on the cluster login node from any folder; it only checks files and calls sbatch. The graph: the three
 # median-beat caches from the raw data, the PTB-XL and MIMIC-IV-ECG refit settings, the sensitivity grid, the
 # per-record run and the hospital runs, each waiting on the caches it reads, and a final job that runs paper.py once
-# every result job has finished. Every path, the partition and the resources are in hpc/paths.sh.
+# every result job has finished. Every path and the resources are in hpc/paths.sh; the partition, the QOS, the
+# node-local disk and the Python are in hpc/cluster.sh (code/README.md, "Running on another cluster").
 set -euo pipefail
 DRY=0
 ONLY=""
@@ -21,6 +22,7 @@ done
 CTF_CODE_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 export CTF_CODE_DIR
 source "$CTF_CODE_DIR/hpc/paths.sh"
+source "$CTF_CODE_DIR/hpc/cluster.sh"
 
 # Prerequisites: the raw inputs that cannot be shipped and the packed env. Each missing one is named with the
 # commands that obtain or build it.
@@ -68,6 +70,7 @@ if [ "$missing" = 1 ]; then
 fi
 if [ "$DRY" = 0 ]; then
   command -v sbatch > /dev/null || { echo "ERROR: sbatch not found; run this on the cluster login node." >&2; exit 1; }
+  cluster_check cpu python
   mkdir -p "$LOG_DIR"
 fi
 
@@ -87,8 +90,7 @@ submit() {
     array="--array=0-$((size - 1))$throttle"
     out="%x_%A_%a.out"
   fi
-  local cmd=(sbatch --parsable "--partition=$PARTITION")
-  [ -n "$EXCLUDE" ] && cmd+=("--exclude=$EXCLUDE")
+  local cmd=(sbatch --parsable ${CPU_SBATCH[@]+"${CPU_SBATCH[@]}"})
   # shellcheck disable=SC2206
   cmd+=(${!res_var} "--job-name=ctf-${name//_/-}" "--output=$LOG_DIR/$out" "--export=ALL,CTF_CODE_DIR=$CTF_CODE_DIR")
   [ -n "$array" ] && cmd+=("$array")

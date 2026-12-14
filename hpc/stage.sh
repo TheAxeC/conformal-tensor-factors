@@ -4,7 +4,8 @@
 set -euo pipefail
 source "$CTF_CODE_DIR/hpc/paths.sh"
 source "$CTF_CODE_DIR/hpc/env_stage.sh"
-SCRATCH="/local/${SLURM_JOB_ID}"
+SR="${SCRATCH_ROOT:-/local}"
+SCRATCH="$SR/${SLURM_JOB_ID}"
 cleanup() { cd "$HOME"; [ -d "$SCRATCH" ] && rm -rf "$SCRATCH"; }
 trap cleanup EXIT SIGINT SIGTERM
 mkdir -p "$SCRATCH/cache" "$SCRATCH/code/results"
@@ -22,19 +23,19 @@ stage_inputs() {
   for e in "$@"; do
     [ -e "${e%%|*}" ] || { echo "ERROR: ${e%%|*} missing; bash hpc/run_all.sh --dry-run names how each input is obtained" >&2; exit 1; }
   done
-  mkdir -p "/local/$USER"
-  exec 9>"/local/$USER/.stage.lock"
+  mkdir -p "$SR/$USER"
+  exec 9>"$SR/$USER/.stage.lock"
   flock 9
   if squeue -h -j "$SLURM_JOB_ID" 2>/dev/null | grep -q .; then
-    for d in /local/[0-9]*; do
+    for d in "$SR"/[0-9]*; do
       [ -O "$d" ] && [ "$d" != "$SCRATCH" ] || continue
       squeue -h -j "${d##*/}" 2>/dev/null | grep -q . || rm -rf "$d"
     done
   fi
   need=1
   for e in "$@"; do need=$((need + $(du -sBG "${e%%|*}" | cut -f1 | tr -dc 0-9))); done
-  avail=$(df --output=avail -BG /local | tail -1 | tr -dc 0-9)
-  [ "$avail" -ge "$need" ] || { echo "ERROR: ${avail}G free on /local of $(hostname), this job stages ${need}G" >&2; exit 1; }
+  avail=$(df --output=avail -BG "$SR" | tail -1 | tr -dc 0-9)
+  [ "$avail" -ge "$need" ] || { echo "ERROR: ${avail}G free on $SR of $(hostname), this job stages ${need}G" >&2; exit 1; }
   for e in "$@"; do mkdir -p "$SCRATCH/${e#*|}"; cp -r "${e%%|*}" "$SCRATCH/${e#*|}/"; done
   flock -u 9
 }
